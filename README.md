@@ -3,7 +3,13 @@
 > Public documentation for [DeckWP](https://deckwp.com) — getting started,
 > API reference, guides, comparisons.
 
-Published at: **https://docs.deckwp.com** (hosting setup pending).
+> **Not published as a site.** There is deliberately no `docs.deckwp.com`
+> subdomain — that idea was dropped. The customer-facing help content
+> lives inside the app at **https://deckwp.com/docs** (the "Central de
+> Ajuda" page, served by `deckwp-app`). This repo is the source for the
+> deeper technical reference — the connector REST/HMAC contract in
+> particular — and is read here on GitHub. Don't add links to
+> `docs.deckwp.com` anywhere; the host does not exist and never will.
 
 ## Stack
 
